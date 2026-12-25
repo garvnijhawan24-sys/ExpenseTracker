@@ -1,4 +1,4 @@
-# NexusSpend
+# pocket cc
 
 A budget and expense tracker built for **VIT Chennai** students.
 
