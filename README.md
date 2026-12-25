@@ -19,7 +19,7 @@ Most budgeting apps assume you're paying monthly rent and buying groceries from 
 - **Food & Transit Comparison (`/alternatives`)**  
   - **Food Compare:** Checks real campus prices alongside estimated checkout totals (base price + delivery + platform fee + packaging − typical coupon) on Swiggy, Zomato, EatSure, and Magicpin/ONDC. Includes quick links to check live prices in each app.
   - **Verified Campus & Nearby Menus:** Transcribed directly from menu boards:
-    - **Gazebo** — 330 items across Gazebo Menu (Cafe & Bakery), Wajhiyyah Foods LLP, Gazebo Shawarma/Chaat/Millet Stall, and the Shakes, Waffles & Mojitos shop
+    - **Gazebo** — 330 items across Gazebo Menu (Cafe & Bakery), Wajhiyyah Foods LLP, Gazebo Shop #1, and Lassi House
     - **North Square** — 234 items across Alpha Menu, SRI'S Menu, and Hot & Cool
     - **Kunti Kolkata Rolls** — 101 rolls across Chicken, Paneer, Mushroom, Egg, Liver, and Veg Delight
   - **Cheapest Transit:** Compares MTC buses (515/555/570), EMU suburban trains, Metro, share autos, Rapido, autos, and cabs from VIT Chennai Gate 1 to Tambaram, Central, Airport, Sholinganallur/OMR, Guindy/Velachery, Marina Beach, and Kelambakkam.
