@@ -2,7 +2,7 @@
 
 A budget and expense tracker built for **VIT Chennai** students.
 
-Most budgeting apps assume you're paying monthly rent and buying groceries from scratch. At VIT Chennai, hostel and mess fees are already paid for the year, so what you're actually managing every month is your pocket money — late-night shawarmas, Gazebo breaks, Uber autos to Tambaram, weekend trips, and random UPI payments. NexusSpend is built around that.
+Most budgeting apps assume you're paying monthly rent and buying groceries from scratch. At VIT Chennai, hostel and mess fees are already paid for the year, so what you're actually managing every month is your pocket money — late-night smuggled snacks purchases, Gazebo breaks, Uber autos to Tambaram, weekend trips, and random UPI payments. pocket cc is built around that.
 
 ## What it does
 
