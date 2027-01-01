@@ -2,7 +2,7 @@
 
 A budget and expense tracker built for **VIT Chennai** students.
 
-Most budgeting apps assume you're paying monthly rent and buying groceries from scratch. At VIT Chennai, hostel and mess fees are already paid for the year, so what you're actually managing every month is your pocket money — late-night smuggled snacks purchases, Gazebo breaks, Uber autos to Tambaram, weekend trips, and random UPI payments. pocket cc is built around that.
+Most budgeting apps assume that you are paying monthly rent and buying groceries from scratch. At VIT Chennai, hostel and mess fees are already paid for the year, so what you're actually managing every month is your pocket money in late-night smuggled snacks purchases, Gazebo breaks, Uber autos to nearby locations, weekend trips, and random UPI payments. pocket cc is built around that.
 
 ## What it does
 
@@ -93,5 +93,5 @@ To set up the Google Client ID:
 
 ## Honest caveats
 
-- **Gazebo, North Square, and Kunti Rolls** prices come directly from menu board photos (prices can change at the stalls over time).
+- **Gazebo, North Square, and Kunti Rolls** prices come directly from menu board photos. (prices can change at the stalls over time).
 - **Swiggy, Zomato, EatSure, and Magicpin** don't offer free public live-pricing APIs, so online checkout totals are realistic Kelambakkam–Vandalur estimates with direct links to verify live prices in each app.
